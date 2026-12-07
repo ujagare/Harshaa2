@@ -621,7 +621,7 @@ const HomePage = () => {
         </script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-screen bg-background overflow-x-hidden">
         <Header />
 
         {showProgramPopup && (
@@ -672,7 +672,7 @@ const HomePage = () => {
                   Annual Guidance Package
                 </h2>
                 <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-gold-dark sm:text-sm">
-                  Tarot • Astrology • Healing (INR 51,000 | USD 510)
+                  Tarot • Astrology • Healing (₹51,000 | $510)
                 </p>
                 <p className="mb-4 text-xs italic leading-relaxed text-muted-foreground sm:text-sm">
                   “A complete yearly roadmap for your life, energy and evolution — with Sarvesh Mopkar &amp; Harshaa Gurnani.”
@@ -956,10 +956,10 @@ const HomePage = () => {
               >
                 <h2
                   id="features-heading"
-                  className="text-4xl md:text-5xl font-extrabold text-foreground mb-6"
+                  className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-foreground mb-6"
                 >
-                  <span className="block whitespace-nowrap">Why choose</span>
-                  <span className="block whitespace-nowrap">
+                  <span className="block sm:whitespace-nowrap">Why choose</span>
+                  <span className="block sm:whitespace-nowrap">
                     Marigold Magick
                   </span>
                 </h2>
@@ -1017,10 +1017,10 @@ const HomePage = () => {
                 >
                   <h2
                     id="transformation-heading"
-                    className="text-4xl md:text-6xl font-extrabold text-foreground mb-8 leading-tight"
+                    className="text-2xl sm:text-4xl md:text-6xl font-extrabold text-foreground mb-8 leading-tight"
                   >
-                    <span className="block whitespace-nowrap">Begin your</span>
-                    <span className="block whitespace-nowrap">
+                    <span className="block sm:whitespace-nowrap">Begin your</span>
+                    <span className="block sm:whitespace-nowrap">
                       transformation
                     </span>
                   </h2>

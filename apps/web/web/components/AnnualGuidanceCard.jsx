@@ -764,10 +764,32 @@ const AnnualGuidanceCard = () => {
                         </p>
 
                         <div
-                          className="flex flex-wrap items-center gap-x-2.5 sm:gap-x-4 gap-y-1 text-xl sm:text-3xl xl:text-[2.25rem] font-extrabold text-[#1E3930] mb-1 sm:mb-2"
+                          className="flex flex-wrap items-center gap-x-3 sm:gap-x-5 gap-y-2 text-xl sm:text-3xl xl:text-[2.25rem] font-extrabold text-[#1E3930] mb-1.5 sm:mb-2"
                           style={{ fontFamily: "Cinzel, serif" }}
                         >
-                          <span className="whitespace-nowrap">INR 51,000</span>
+                          <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                            <span
+                              aria-hidden="true"
+                              className="inline-flex h-7 w-7 sm:h-9 sm:w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#294C40]/10 ring-1 ring-[#B39150]/55 text-[#1E3930]"
+                            >
+                              <svg
+                                className="h-3.5 w-3.5 sm:h-[18px] sm:w-[18px]"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              >
+                                <path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a4 4 0 0 0 0-8" />
+                              </svg>
+                            </span>
+                            <span>51,000</span>
+                            <span className="text-[11px] sm:text-sm font-bold tracking-[0.14em] text-[#856426]">
+                              INR
+                            </span>
+                          </span>
+
                           <span
                             className="hidden sm:inline-block h-7 w-px bg-[#B39150]/65"
                             aria-hidden="true"
@@ -775,7 +797,30 @@ const AnnualGuidanceCard = () => {
                           <span className="sm:hidden text-[#B39150] font-light">
                             &bull;
                           </span>
-                          <span className="whitespace-nowrap">USD 510</span>
+
+                          <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                            <span
+                              aria-hidden="true"
+                              className="inline-flex h-7 w-7 sm:h-9 sm:w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#294C40]/10 ring-1 ring-[#B39150]/55 text-[#1E3930]"
+                            >
+                              <svg
+                                className="h-3.5 w-3.5 sm:h-[18px] sm:w-[18px]"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              >
+                                <line x1="12" y1="2" x2="12" y2="22" />
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                              </svg>
+                            </span>
+                            <span>510</span>
+                            <span className="text-[11px] sm:text-sm font-bold tracking-[0.14em] text-[#856426]">
+                              USD
+                            </span>
+                          </span>
                         </div>
 
                         <p className="max-w-none text-[14px] sm:text-lg italic text-[#4D3F30] leading-snug">

@@ -60,12 +60,15 @@
     scroll-behavior: auto;
     scrollbar-color: hsl(var(--gold)) hsl(var(--primary) / 0.12);
     scrollbar-width: thin;
+    overflow-x: hidden;
+    max-width: 100%;
   }
 
   body {
     @apply bg-background text-foreground;
     font-family: "Cormorant Garamond", serif;
-    overflow-x: clip;
+    overflow-x: hidden;
+    max-width: 100%;
     font-feature-settings: "kern" 1;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;

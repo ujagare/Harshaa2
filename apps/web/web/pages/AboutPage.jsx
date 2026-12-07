@@ -177,12 +177,12 @@ const AboutPage = () => {
         </script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-screen bg-background overflow-x-hidden">
         <Header />
 
-        <main>
+        <main className="overflow-x-hidden">
           <section
-            className="py-8 sm:py-16 sacred-pattern"
+            className="py-10 sm:py-16 sacred-pattern overflow-hidden"
             aria-labelledby="about-main-heading"
           >
             <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -194,14 +194,14 @@ const AboutPage = () => {
               >
                 <h1
                   id="about-main-heading"
-                  className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6"
+                  className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-4 sm:mb-6 text-center leading-snug"
                 >
-                  <span className="block whitespace-nowrap">Meet</span>
-                  <span className="block whitespace-nowrap">
+                  <span className="block">Meet</span>
+                  <span className="block sm:whitespace-nowrap">
                     Harshaa Gurnani
                   </span>
                 </h1>
-                <p className="mx-auto text-center text-xl text-muted-foreground leading-relaxed">
+                <p className="mx-auto text-center text-lg sm:text-xl text-muted-foreground leading-relaxed">
                   The heart behind Marigold Magick, where ancient wisdom meets
                   modern healing.
                 </p>
@@ -209,17 +209,20 @@ const AboutPage = () => {
             </div>
           </section>
 
-          <section className="py-6 lg:py-16" aria-labelledby="journey-heading">
+          <section
+            className="py-6 lg:py-16 overflow-hidden"
+            aria-labelledby="journey-heading"
+          >
             <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-12 items-center max-w-6xl mx-auto">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center max-w-6xl mx-auto">
                 <motion.div
                   initial={{ opacity: 0, x: -30 }}
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6 }}
-                  className="relative"
+                  className="relative min-w-0"
                 >
-                  <div className="aspect-auto h-[70vh] lg:aspect-[4/5] lg:h-auto rounded-2xl overflow-hidden mystical-border">
+                  <div className="aspect-auto h-[60vh] sm:h-[70vh] lg:aspect-[4/5] lg:h-auto rounded-2xl overflow-hidden mystical-border">
                     <img
                       src={heroImageUrl}
                       loading="lazy"
@@ -229,7 +232,7 @@ const AboutPage = () => {
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <div className="absolute -top-6 -left-6 w-32 h-32 rounded-2xl emerald-gradient opacity-20 blur-3xl" />
+                  <div className="pointer-events-none absolute -top-6 -left-6 w-32 h-32 rounded-2xl emerald-gradient opacity-20 blur-3xl" />
                 </motion.div>
 
                 <motion.div
@@ -237,15 +240,16 @@ const AboutPage = () => {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6 }}
+                  className="min-w-0 text-center lg:text-left"
                 >
                   <h2
                     id="journey-heading"
-                    className="text-4xl font-bold text-foreground mb-6"
+                    className="text-2xl sm:text-4xl font-bold text-foreground mb-5 sm:mb-6 text-center lg:text-left leading-snug"
                   >
-                    <span className="block whitespace-nowrap">
+                    <span className="block sm:whitespace-nowrap">
                       A journey of
                     </span>
-                    <span className="block whitespace-nowrap">
+                    <span className="block sm:whitespace-nowrap">
                       transformation
                     </span>
                   </h2>
@@ -291,7 +295,7 @@ const AboutPage = () => {
               >
                 <h2
                   id="philosophy-heading"
-                  className="text-4xl md:text-5xl font-bold text-foreground mb-6"
+                  className="text-2xl sm:text-4xl md:text-5xl font-bold text-foreground mb-6 text-center"
                 >
                   Our philosophy
                 </h2>
@@ -369,11 +373,11 @@ const AboutPage = () => {
                       <BookOpen className="h-7 w-7 text-gold-dark" />
                     </div>
                     <div>
-                      <h3 className="mb-4 text-2xl font-semibold text-foreground">
-                        <span className="block whitespace-nowrap">
+                      <h3 className="mb-4 text-xl sm:text-2xl font-semibold text-foreground">
+                        <span className="block sm:whitespace-nowrap">
                           Empowerment
                         </span>
-                        <span className="block whitespace-nowrap">
+                        <span className="block sm:whitespace-nowrap">
                           through wisdom
                         </span>
                       </h3>
@@ -401,10 +405,12 @@ const AboutPage = () => {
               >
                 <h2
                   id="credentials-heading"
-                  className="text-4xl md:text-5xl font-bold text-foreground mb-6"
+                  className="text-2xl sm:text-4xl md:text-5xl font-bold text-foreground mb-6 text-center"
                 >
-                  <span className="block whitespace-nowrap">Credentials &</span>
-                  <span className="block whitespace-nowrap">training</span>
+                  <span className="block sm:whitespace-nowrap">
+                    Credentials &amp;
+                  </span>
+                  <span className="block sm:whitespace-nowrap">training</span>
                 </h2>
                 <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
                   Years of dedicated study and practice across multiple healing

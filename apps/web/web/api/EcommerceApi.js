@@ -63,7 +63,7 @@ const products = [
     subtitle:
       "A complete yearly roadmap for your life, energy & evolution with Sarvesh Mopkar & Harshaa Gurnani.",
     description:
-      "<p>Includes a detailed month-wise Annual Tarot Reading PDF, Vedic &amp; Nakshatra Horoscope Analysis, 12 Monthly 30-min Guidance Calls, and a Complimentary 60-min Sound Healing Session. Contribution: INR 51,000 | USD 510.</p>",
+      "<p>Includes a detailed month-wise Annual Tarot Reading PDF, Vedic &amp; Nakshatra Horoscope Analysis, 12 Monthly 30-min Guidance Calls, and a Complimentary 60-min Sound Healing Session. Contribution: ₹51,000 | $510.</p>",
     image: annualGuidanceCover,
     images: [{ id: "annual-guidance-1", url: annualGuidanceCover }],
     ribbon_text: "Featured",

@@ -304,7 +304,7 @@ const ContactPage = () => {
         </script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-screen bg-background overflow-x-hidden">
         <Header />
 
         <section className="py-24 sacred-pattern">
@@ -315,7 +315,7 @@ const ContactPage = () => {
               transition={{ duration: 0.6 }}
               className="max-w-4xl mx-auto text-center mb-16"
             >
-              <AnimatedHeading className="text-5xl md:text-6xl font-bold text-foreground mb-6">
+              <AnimatedHeading className="text-3xl sm:text-5xl md:text-6xl font-bold text-foreground mb-6">
                 Get in touch
               </AnimatedHeading>
               <p className="mx-auto text-center text-xl text-muted-foreground leading-relaxed">

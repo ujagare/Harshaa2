@@ -134,10 +134,10 @@ const TestimonialsPage = () => {
         </script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-screen bg-background overflow-x-hidden">
         <Header />
 
-        <section className="py-4 sacred-pattern">
+        <section className="py-8 sm:py-12 sacred-pattern overflow-hidden">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -145,8 +145,8 @@ const TestimonialsPage = () => {
               transition={{ duration: 0.6 }}
               className="mx-auto grid max-w-6xl items-center gap-6 lg:grid-cols-[0.95fr_1.05fr]"
             >
-              <div className="text-center lg:text-left">
-                <h1 className="mb-3 text-4xl font-bold leading-tight text-foreground md:text-5xl">
+              <div className="min-w-0 text-center lg:text-left">
+                <h1 className="mb-3 text-2xl sm:text-4xl font-bold leading-snug text-foreground md:text-5xl text-center lg:text-left">
                   <span className="block">Transformation</span>
                   <span className="block">stories</span>
                 </h1>

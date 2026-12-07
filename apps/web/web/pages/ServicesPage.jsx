@@ -261,7 +261,7 @@ const ServicesPage = () => {
         </script>
       </Helmet>
 
-      <div className="min-h-screen bg-background">
+      <div className="min-h-screen bg-background overflow-x-hidden">
         <Header />
 
         <section className="relative overflow-hidden pt-20 pb-8 md:pt-32 md:pb-16 sacred-pattern">
@@ -312,48 +312,52 @@ const ServicesPage = () => {
               transition={{ duration: 0.6 }}
               className="mb-16 scroll-mt-28 overflow-hidden rounded-2xl border border-gold/30 bg-gradient-to-br from-primary via-primary to-primary/90 text-primary-foreground shadow-2xl shadow-primary/20"
             >
-              <div className="relative p-7 sm:p-10 lg:p-12">
+              <div className="relative p-5 sm:p-10 lg:p-12">
                 <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold-light to-transparent" />
-                <div className="absolute -right-20 -top-20 h-56 w-56 rounded-full bg-gold/15 blur-3xl" />
+                <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-gold/15 blur-3xl" />
 
-                <div className="relative grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
-                  <div>
-                    <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-gold/35 bg-gold/10 px-4 py-2">
-                      <Sparkles className="h-4 w-4 text-gold-light" />
-                      <span className="text-sm font-bold uppercase tracking-[0.18em] text-gold-light">
+                <div className="relative grid gap-8 lg:gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
+                  <div className="min-w-0">
+                    <div className="mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-gold/35 bg-gold/10 px-3.5 py-1.5 sm:px-4 sm:py-2">
+                      <Sparkles className="h-4 w-4 flex-shrink-0 text-gold-light" />
+                      <span className="text-[11px] sm:text-sm font-bold uppercase tracking-[0.12em] sm:tracking-[0.18em] text-gold-light leading-snug">
                         A 6-week Deep Transformation Experience
                       </span>
                     </div>
-                    <h2 className="mb-5 text-3xl font-bold text-primary-foreground md:text-5xl">
-                      <span className="block whitespace-nowrap">Abundance</span>
-                      <span className="block whitespace-nowrap">
+                    <h2 className="mb-5 text-2xl sm:text-4xl font-bold text-primary-foreground md:text-5xl leading-snug">
+                      <span className="block sm:whitespace-nowrap">
+                        Abundance
+                      </span>
+                      <span className="block sm:whitespace-nowrap">
                         Breakthrough
                       </span>
-                      <span className="block whitespace-nowrap">Program</span>
+                      <span className="block sm:whitespace-nowrap">
+                        Program
+                      </span>
                     </h2>
-                    <p className="mb-5 max-w-none text-lg text-primary-foreground/85">
+                    <p className="mb-5 max-w-none text-base sm:text-lg text-primary-foreground/85">
                       A transformative 4 session package combining Oracle, EFT
                       and counselling to unlock your full abundance potential.
                     </p>
-                    <p className="mb-7 max-w-none text-lg text-primary-foreground/85">
+                    <p className="mb-7 max-w-none text-base sm:text-lg text-primary-foreground/85">
                       Transform scarcity into possibility, self-doubt into
                       confidence and intention into aligned abundance.
                     </p>
 
                     <div className="grid gap-4 sm:grid-cols-2">
-                      <div className="rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-5">
-                        <p className="mb-1 text-sm font-semibold uppercase tracking-[0.16em] text-gold-light">
+                      <div className="min-w-0 rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-4 sm:p-5">
+                        <p className="mb-1 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-gold-light">
                           Investment For the Program -
                         </p>
-                        <p className="text-2xl font-bold text-primary-foreground">
+                        <p className="text-xl sm:text-2xl font-bold text-primary-foreground">
                           Rs. 1 lac.
                         </p>
                       </div>
-                      <div className="rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-5">
-                        <p className="mb-1 text-sm font-semibold uppercase tracking-[0.16em] text-gold-light">
+                      <div className="min-w-0 rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-4 sm:p-5">
+                        <p className="mb-1 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] text-gold-light">
                           Duration -
                         </p>
-                        <p className="text-base font-semibold text-primary-foreground">
+                        <p className="text-sm sm:text-base font-semibold text-primary-foreground">
                           4 sessions spread across 6 weeks (mix of offline and
                           online)
                         </p>
@@ -361,40 +365,46 @@ const ServicesPage = () => {
                     </div>
                   </div>
 
-                  <div className="grid gap-5">
-                    <div className="rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-6">
-                      <h3 className="mb-4 text-xl font-semibold text-primary-foreground">
-                        <span className="block whitespace-nowrap">
+                  <div className="grid gap-5 min-w-0">
+                    <div className="min-w-0 rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-5 sm:p-6">
+                      <h3 className="mb-4 text-lg sm:text-xl font-semibold text-primary-foreground">
+                        <span className="block sm:whitespace-nowrap">
                           What you will
                         </span>
-                        <span className="block whitespace-nowrap">
+                        <span className="block sm:whitespace-nowrap">
                           achieve -
                         </span>
                       </h3>
                       <ul className="space-y-3">
                         {programAchievements.map((item) => (
-                          <li key={item} className="text-primary-foreground/85">
+                          <li
+                            key={item}
+                            className="text-base sm:text-lg text-primary-foreground/85 break-words"
+                          >
                             <span>{item}</span>
                           </li>
                         ))}
                       </ul>
                     </div>
 
-                    <div className="rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-6">
-                      <h3 className="mb-4 text-xl font-semibold text-primary-foreground">
-                        <span className="block whitespace-nowrap">
+                    <div className="min-w-0 rounded-xl border border-primary-foreground/15 bg-primary-foreground/8 p-5 sm:p-6">
+                      <h3 className="mb-4 text-lg sm:text-xl font-semibold text-primary-foreground leading-snug">
+                        <span className="block sm:whitespace-nowrap">
                           A 6-week Deep
                         </span>
-                        <span className="block whitespace-nowrap">
+                        <span className="block sm:whitespace-nowrap">
                           Transformation
                         </span>
-                        <span className="block whitespace-nowrap">
+                        <span className="block sm:whitespace-nowrap">
                           Experience Includes
                         </span>
                       </h3>
                       <ul className="space-y-3">
                         {programIncludes.map((item) => (
-                          <li key={item} className="text-primary-foreground/85">
+                          <li
+                            key={item}
+                            className="text-base sm:text-lg text-primary-foreground/85 break-words"
+                          >
                             <span>{item}</span>
                           </li>
                         ))}
@@ -403,20 +413,20 @@ const ServicesPage = () => {
                   </div>
                 </div>
 
-                <p className="relative mt-8 max-w-none border-t border-primary-foreground/15 pt-6 text-lg font-semibold text-gold-light">
+                <p className="relative mt-8 max-w-none border-t border-primary-foreground/15 pt-6 text-base sm:text-lg font-semibold text-gold-light">
                   Jump in to experience a mindset shift like never before!
                 </p>
-                <p className="relative mt-3 max-w-none text-lg font-semibold text-primary-foreground">
-                  <span className="block whitespace-nowrap">
+                <p className="relative mt-3 max-w-none text-base sm:text-lg font-semibold text-primary-foreground">
+                  <span className="block sm:whitespace-nowrap">
                     WhatsApp to Harshaa
                   </span>
-                  <span className="block whitespace-nowrap">
+                  <span className="block sm:whitespace-nowrap">
                     on +91 8698304955 to sign up.
                   </span>
                 </p>
                 <Button
                   asChild
-                  className="gold-gradient relative mt-6 h-12 px-7 shadow-lg shadow-gold/20 hover:opacity-95"
+                  className="gold-gradient relative mt-6 h-12 w-full sm:w-auto px-6 sm:px-7 text-sm sm:text-base shadow-lg shadow-gold/20 hover:opacity-95"
                 >
                   <a href={whatsAppLink} target="_blank" rel="noreferrer">
                     WhatsApp to sign up
@@ -442,9 +452,9 @@ const ServicesPage = () => {
               transition={{ duration: 0.6 }}
               className="max-w-4xl mx-auto text-center"
             >
-              <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-                <span className="block whitespace-nowrap">Ready to begin</span>
-                <span className="block whitespace-nowrap">your journey?</span>
+              <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-foreground mb-6">
+                <span className="block sm:whitespace-nowrap">Ready to begin</span>
+                <span className="block sm:whitespace-nowrap">your journey?</span>
               </h2>
               <p className="mx-auto text-center text-xl text-muted-foreground mb-8 leading-relaxed">
                 Each service can be experienced individually or combined for a
