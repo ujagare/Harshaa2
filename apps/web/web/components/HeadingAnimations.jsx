@@ -6,6 +6,14 @@ import { SplitText } from "gsap/SplitText";
 
 gsap.registerPlugin(SplitText, ScrollTrigger);
 
+const styleId = "animated-heading-styles";
+if (typeof document !== "undefined" && !document.getElementById(styleId)) {
+  const style = document.createElement("style");
+  style.id = styleId;
+  style.textContent = `.gsap-word { display: inline-block; white-space: nowrap; }`;
+  document.head.appendChild(style);
+}
+
 const headingSelector =
   "h1:not([data-gsap-heading]), h2:not([data-gsap-heading]), h3:not([data-gsap-heading]), h4:not([data-gsap-heading])";
 
@@ -29,7 +37,11 @@ const HeadingAnimations = () => {
 
         heading.dataset.gsapHeadingAnimated = "true";
 
-        const split = SplitText.create(heading, { type: "chars" });
+        const split = SplitText.create(heading, {
+          type: "words,chars",
+          wordsClass: "gsap-word",
+          charsClass: "gsap-char",
+        });
         splits.push(split);
 
         gsap.from(split.chars, {

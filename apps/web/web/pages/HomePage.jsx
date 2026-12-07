@@ -3,10 +3,12 @@ import { Helmet } from "react-helmet";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Sparkles, Heart, Zap, Eye, X, MessageCircle } from "lucide-react";
+import { ArrowRight, Sparkles, Heart, Zap, Eye, X } from "lucide-react";
 import AnimatedHeading from "@/components/AnimatedHeading.jsx";
 import Header from "@/components/Header.jsx";
-import TheRememberingCard from "@/components/TheRememberingCard.jsx";
+import AnnualGuidanceCard, {
+  BrochureGateModal,
+} from "@/components/AnnualGuidanceCard.jsx";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -24,48 +26,8 @@ import marigoldImage from "../../src/assets/image/Home/MariGold-removebg-preview
 const HomePage = () => {
   const [showProgramPopup, setShowProgramPopup] = useState(false);
   const [hasProgramPromptLoaded, setHasProgramPromptLoaded] = useState(false);
+  const [showBrochureModal, setShowBrochureModal] = useState(false);
 
-  const rememberingSteps = [
-    {
-      num: 1,
-      title: "UNRAVEL",
-      subtitle: "Phase 01",
-      desc: "Uncover what's keeping you stuck",
-    },
-    {
-      num: 2,
-      title: "RELEASE",
-      subtitle: "Phase 02",
-      desc: "Release limiting beliefs & emotional blocks",
-    },
-    {
-      num: 3,
-      title: "DISCOVER",
-      subtitle: "Phase 03",
-      desc: "Discover your innate gifts & strengths",
-    },
-    {
-      num: 4,
-      title: "REMEMBER",
-      subtitle: "Phase 04",
-      desc: "Reconnect with your authentic self",
-    },
-    {
-      num: 5,
-      title: "ACTIVATE",
-      subtitle: "Phase 05",
-      desc: "Activate your unique potential & purpose",
-    },
-    {
-      num: 6,
-      title: "EMBODY",
-      subtitle: "Phase 06",
-      desc: "Embody the person you're here to become",
-    },
-  ];
-
-  const rememberingWhatsAppLink =
-    "https://wa.me/918698304955?text=Hi%20Harshaa%2C%20I%20want%20to%20explore%20The%20Remembering%20journey.";
   // Disable body overflow when popup is open
   useEffect(() => {
     if (showProgramPopup) {
@@ -700,50 +662,52 @@ const HomePage = () => {
                 <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-gold/35 bg-gold/10 px-3 py-1.5 sm:mb-5 sm:px-4 sm:py-2">
                   <Sparkles className="h-3.5 w-3.5 flex-shrink-0 text-gold-dark sm:h-4 sm:w-4" />
                   <span className="text-xs font-bold uppercase tracking-[0.15em] text-gold-dark sm:text-sm sm:tracking-[0.18em]">
-                    New Transformational Journey
+                    Touch And Move LLP
                   </span>
                 </div>
                 <h2
                   className="mb-2 pr-8 text-xl font-bold leading-tight text-foreground sm:mb-3 sm:pr-10 sm:text-2xl"
                   style={{ fontFamily: "Cinzel, serif" }}
                 >
-                  THE REMEMBERING
+                  Annual Guidance Package
                 </h2>
                 <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-gold-dark sm:text-sm">
-                  A 6-Session Journey (Tarot • EFT • Coaching)
+                  Tarot • Astrology • Healing (INR 51,000 | USD 510)
                 </p>
                 <p className="mb-4 text-xs italic leading-relaxed text-muted-foreground sm:text-sm">
-                  “What if your greatest gift isn’t something you need to find... but something you need to remember?”
+                  “A complete yearly roadmap for your life, energy and evolution — with Sarvesh Mopkar &amp; Harshaa Gurnani.”
                 </p>
                 <div className="flex flex-col gap-3">
                   <Button
-                    asChild
-                    className="gold-gradient h-11 w-full px-4 text-sm font-semibold sm:h-12 sm:text-base"
+                    type="button"
+                    onClick={() => {
+                      setShowProgramPopup(false);
+                      setShowBrochureModal(true);
+                    }}
+                    className="gold-gradient h-11 w-full px-4 text-sm font-semibold sm:h-12 sm:text-base flex items-center justify-center gap-2"
                   >
-                    <Link
-                      to="/services#the-remembering-journey"
-                      onClick={() => setShowProgramPopup(false)}
-                      className="flex items-center justify-center gap-2"
-                    >
-                      <span>Explore 6-Session Journey</span>
-                      <ArrowRight className="h-4 w-4 flex-shrink-0" />
-                    </Link>
+                    <span>Download Brochure PDF</span>
+                    <ArrowRight className="h-4 w-4 flex-shrink-0" />
                   </Button>
                   <div className="grid grid-cols-2 gap-3">
                     <Button
-                      type="button"
+                      asChild
                       variant="outline"
-                      onClick={() => setShowProgramPopup(false)}
                       className="h-11 w-full border-foreground/20 px-4 text-sm font-semibold text-foreground hover:bg-foreground/5 sm:h-12 sm:text-base"
                     >
-                      Maybe later
+                      <Link
+                        to="/services#annual-guidance-package"
+                        onClick={() => setShowProgramPopup(false)}
+                      >
+                        View Details
+                      </Link>
                     </Button>
                     <Button
                       type="button"
                       className="gold-gradient h-11 w-full px-4 text-sm font-semibold shadow-lg shadow-gold/20 hover:opacity-95 sm:h-12 sm:text-base"
                       onClick={() => {
                         window.open(
-                          "https://wa.me/918698304955?text=Hi%20Harshaa%2C%20I%20want%20to%20explore%20The%20Remembering%20journey.",
+                          "https://wa.me/918698304955?text=Hi%20Harshaa%2C%20I%20would%20like%20to%20enquire%20about%20the%20Annual%20Guidance%20Package.",
                           "_blank",
                         );
                         setShowProgramPopup(false);
@@ -758,6 +722,11 @@ const HomePage = () => {
           </div>
         )}
 
+        <BrochureGateModal
+          isOpen={showBrochureModal}
+          onClose={() => setShowBrochureModal(false)}
+        />
+
         {hasProgramPromptLoaded && !showProgramPopup && (
           <motion.button
             type="button"
@@ -768,13 +737,13 @@ const HomePage = () => {
             className="fixed bottom-4 left-4 right-4 z-40 mx-auto max-w-sm rounded-2xl border border-gold/40 bg-primary px-4 py-3 text-left text-primary-foreground shadow-2xl shadow-primary/25 transition-all duration-300 hover:-translate-y-1 hover:border-gold sm:bottom-5 sm:left-auto sm:right-5 sm:max-w-xs sm:px-5 sm:py-4"
           >
             <span className="mb-1 block text-xs font-bold uppercase tracking-[0.15em] text-gold-light sm:tracking-[0.18em]">
-              Featured Journey
+              Yearly Roadmap
             </span>
             <span className="block text-sm font-bold sm:text-base">
-              The Remembering (6 Sessions)
+              Annual Guidance Package
             </span>
             <span className="mt-1 block text-xs text-primary-foreground/75 sm:text-sm">
-              Tap to view full journey
+              Tap for details &amp; PDF brochure
             </span>
           </motion.button>
         )}
@@ -884,10 +853,13 @@ const HomePage = () => {
             </div>
           </section>
 
-          {/* THE REMEMBERING - Poster UI Component Section on Homepage */}
-          <section id="the-remembering-journey" className="py-16 bg-background">
-            <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-              <TheRememberingCard />
+          {/* Annual Guidance Package — Editorial Luxury Showcase */}
+          <section
+            aria-label="Annual Guidance Package"
+            className="py-12 sm:py-20 lg:py-24 bg-background"
+          >
+            <div className="container mx-auto px-3.5 sm:px-6 lg:px-8">
+              <AnnualGuidanceCard />
             </div>
           </section>
 

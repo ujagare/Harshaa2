@@ -2,6 +2,11 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "apps/web/dist",
+  "functions": {
+    "api/send-brochure.js": {
+      "includeFiles": "apps/web/public/annual-guidance-package.pdf"
+    }
+  },
   "rewrites": [
     {
       "source": "/api/:path*",

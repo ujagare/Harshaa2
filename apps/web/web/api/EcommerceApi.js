@@ -3,6 +3,7 @@ import abundanceImage from "../../src/assets/image/shop/29edae1e-b0be-4e20-ad03-
 import eftImage from "../../src/assets/image/shop/2af24bd0-93be-41bb-8e83-506d3e68b035 (1).webp";
 import tarotImage from "../../src/assets/image/shop/39d293fd-023f-47b6-8180-9034f3317f24.webp";
 import fullHealingImage from "../../src/assets/image/shop/7bd653b8-fd89-4df9-b44c-edb4fc28f02f.webp";
+import annualGuidanceCover from "../../src/assets/image/AnnualGuidance/catalog-cover.webp";
 
 const currencyInfo = {
   currency: "INR",
@@ -57,21 +58,22 @@ const products = [
     ],
   },
   {
-    id: "the-remembering-journey",
-    title: "THE REMEMBERING\n(6-Session Journey)",
-    subtitle: "Uncover your gifts & become more fully you through Tarot, EFT & Coaching.",
+    id: "annual-guidance-package",
+    title: "Annual Guidance\nPackage",
+    subtitle:
+      "A complete yearly roadmap for your life, energy & evolution with Sarvesh Mopkar & Harshaa Gurnani.",
     description:
-      "<p>A transformational 6-session journey guided through Unravel, Release, Discover, Remember, Activate & Embody phases.</p>",
-    image: fullHealingImage,
-    images: [{ id: "remembering-1", url: fullHealingImage }],
+      "<p>Includes a detailed month-wise Annual Tarot Reading PDF, Vedic &amp; Nakshatra Horoscope Analysis, 12 Monthly 30-min Guidance Calls, and a Complimentary 60-min Sound Healing Session. Contribution: INR 51,000 | USD 510.</p>",
+    image: annualGuidanceCover,
+    images: [{ id: "annual-guidance-1", url: annualGuidanceCover }],
     ribbon_text: "Featured",
     purchasable: true,
     additional_info: [],
     variants: [
       {
-        id: "the-remembering-6-sessions",
-        title: "6 Sessions",
-        price_in_cents: 66000,
+        id: "annual-guidance-yearly-roadmap",
+        title: "12-Month Package",
+        price_in_cents: 5100000,
         sale_price_in_cents: null,
         currency_info: currencyInfo,
         manage_inventory: false,
